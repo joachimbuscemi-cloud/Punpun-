@@ -1,0 +1,11 @@
+{
+  "name": "punpun",
+  "private": true,
+  "type": "module",
+  "description": "Personal TFT meta app: comps, items, augments and champions tier lists, refreshed every 2 hours.",
+  "scripts": {
+    "update": "node scraper/update.mjs",
+    "serve": "python3 -m http.server 8080 --directory site"
+  },
+  "engines": { "node": ">=18" }
+}
